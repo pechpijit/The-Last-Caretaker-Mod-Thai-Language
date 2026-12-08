@@ -20,4 +20,4 @@
 
 ต้องการถอนม็อด ให้ปิดเกมแล้วลบเฉพาะสามไฟล์ในตาราง
 
-ฟอนต์ Sarabun เผยแพร่ตาม SIL Open Font License 1.1 (รวมใบอนุญาตไว้ในไฟล์ม็อดแล้ว)
+ฟอนต์ Sarabun © 2018 The Sarabun Project Authors · [ใบอนุญาต SIL Open Font License 1.1](licenses/Sarabun-OFL.txt)
