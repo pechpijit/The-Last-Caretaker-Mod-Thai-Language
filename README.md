@@ -1,8 +1,8 @@
 # The Last Caretaker ภาษาไทย
 
-สำหรับ Steam บน Windows · Update 7 บิลด์ 27024100 · ม็อดใช้ช่องภาษา English ของเกม
+สำหรับ Steam บน Windows · Update 8.0 บิลด์ 27464364 · ม็อดใช้ช่องภาษา English ของเกม
 
-**[ดาวน์โหลด ZIP ม็อดภาษาไทย](https://github.com/pechpijit/The-Last-Caretaker-Mod-Thai-Language/releases/latest/download/The-Last-Caretaker-Thai-Update7-27024100.zip)**
+**[ดาวน์โหลด ZIP ม็อดภาษาไทย](https://github.com/pechpijit/The-Last-Caretaker-Mod-Thai-Language/releases/download/update8-27464364/The-Last-Caretaker-Thai-Update8-27464364.zip)**
 
 ## วิธีติดตั้ง
 
@@ -10,7 +10,7 @@
 
 ## ภายใน ZIP
 
-ทั้งสามไฟล์อยู่ใน `Voyage/Content/Paks/` และใช้ร่วมกัน
+ไฟล์ม็อดทั้งสามอยู่ใน `Voyage/Content/Paks/` และใช้ร่วมกัน
 
 | ไฟล์ | เนื้อหา |
 |---|---|
@@ -19,5 +19,7 @@
 | `TLC_Thai_P.utoc` | ดัชนีที่เกมใช้ค้นหาข้อมูลในไฟล์ `.ucas` |
 
 ต้องการถอนม็อด ให้ปิดเกมแล้วลบเฉพาะสามไฟล์ในตาราง
+
+ภายใน ZIP มีใบอนุญาตฟอนต์ `Sarabun-OFL.txt` ที่ระดับบนสุดด้วย
 
 ฟอนต์ Sarabun © 2018 The Sarabun Project Authors · [ใบอนุญาต SIL Open Font License 1.1](licenses/Sarabun-OFL.txt)
