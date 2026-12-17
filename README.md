@@ -1,4 +1,4 @@
-# The Last Caretaker ภาษาไทย
+# ม็อดภาษาไทย The Last Caretaker
 
 สำหรับ Steam บน Windows · Update 8.0 บิลด์ 27464364 · ม็อดใช้ช่องภาษา English ของเกม
 
